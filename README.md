@@ -1,5 +1,29 @@
 # TailwindPlus MCP Server
 
+TailwindPlus MCP server
+
+## Table of contents
+
+- [Quick Start](#quick-start)
+- [Shared config (team)](#shared-config-team)
+- [Other clients](#other-clients)
+- [Claude Desktop](#claude-desktop)
+- [Tips](#tips)
+- [Example usage](#example-usage)
+- [Environment Variables](#environment-variables)
+- [Project Settings](#project-settings)
+- [Available Tools](#available-tools)
+- [Available Resources](#available-resources)
+- [Parameters](#parameters)
+- [Component Organization](#component-organization)
+- [Development](#development)
+- [Running in this project](#running-in-this-project)
+- [Running a development version in another project](#running-a-development-version-in-another-project)
+- [Inspecting the server directly](#inspecting-the-server-directly)
+- [Data Source](#data-source)
+
+---
+
 An MCP (Model Context Protocol) server for TailwindPlus UI components.
 
 ## Quick Start
@@ -109,7 +133,6 @@ Ask for UI:
        "version": "2025-07-14-204017",
        "full_name": "Application UI.Forms.Input Groups.Input with keyboard shortcut",
      … +16 lines (ctrl+r to expand)
-
 
  Perfect! Here are two ideal options for a header search input:
 
@@ -303,3 +326,11 @@ Downloader](https://github.com/richardkmichael/tailwindplus-downloader).
 Configure via:
 - Command line: `--tailwindplus-data /path/to/data.json`
 - Environment: `MCP_TAILWINDPLUS_DATA=/path/to/data.json`
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
